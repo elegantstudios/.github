@@ -19,7 +19,7 @@
 Coming soon to Roblox.
 
 <!-- TODO: replace 'Coming soon to Roblox.' with one sentence about the game -->
-**[Shawarma Rush](https://github.com/elegantstudios/shawarma-rush)** &nbsp;`In development`<br>
+**Shawarma Rush** &nbsp;`In development`<br>
 Coming soon to Roblox.
 
 <br>
